@@ -1,6 +1,6 @@
 {
-  "last_refreshed": "2026-12-10 23:28 ET",
-  "current_date": "2026-12-10",
+  "last_refreshed": "2026-12-11 01:39 ET",
+  "current_date": "2026-12-11",
   "data_source": "USAspending.gov API",
   "raw_records": 12805,
   "accepted_records": 7532,
@@ -12,7 +12,7 @@
   "records_low_category_confidence": 82,
   "records_low_mapping_confidence": 0,
   "records_low_date_confidence": 0,
-  "duration_seconds": 1736.4,
+  "duration_seconds": 1708.7,
   "by_company": {
     "Airbus": 11,
     "Boeing": 1480,
