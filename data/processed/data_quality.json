@@ -1,6 +1,6 @@
 {
-  "last_refreshed": "2026-12-09 20:33 ET",
-  "current_date": "2026-12-09",
+  "last_refreshed": "2026-12-10 23:28 ET",
+  "current_date": "2026-12-10",
   "data_source": "USAspending.gov API",
   "raw_records": 12805,
   "accepted_records": 7532,
@@ -12,12 +12,12 @@
   "records_low_category_confidence": 82,
   "records_low_mapping_confidence": 0,
   "records_low_date_confidence": 0,
-  "duration_seconds": 2428.5,
+  "duration_seconds": 1736.4,
   "by_company": {
-    "Airbus": 10,
+    "Airbus": 11,
     "Boeing": 1480,
     "General Dynamics": 1865,
-    "Lockheed Martin": 1544,
+    "Lockheed Martin": 1543,
     "Northrop Grumman": 754,
     "RTX / Raytheon": 1693,
     "SpaceX": 186
