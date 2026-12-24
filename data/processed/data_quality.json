@@ -1,10 +1,10 @@
 {
-  "last_refreshed": "2026-12-23 14:38 ET",
-  "current_date": "2026-12-23",
+  "last_refreshed": "2026-12-24 12:48 ET",
+  "current_date": "2026-12-24",
   "data_source": "USAspending.gov API",
-  "raw_records": 12867,
-  "accepted_records": 7588,
-  "rejected_records": 5279,
+  "raw_records": 12886,
+  "accepted_records": 7606,
+  "rejected_records": 5280,
   "unmapped_candidates": 31,
   "records_missing_potential_value": 162,
   "records_missing_perf_end": 0,
@@ -12,14 +12,14 @@
   "records_low_category_confidence": 78,
   "records_low_mapping_confidence": 0,
   "records_low_date_confidence": 0,
-  "duration_seconds": 4326.2,
+  "duration_seconds": 3796.5,
   "by_company": {
     "Airbus": 11,
-    "Boeing": 1479,
-    "General Dynamics": 1872,
-    "Lockheed Martin": 1545,
-    "Northrop Grumman": 781,
-    "RTX / Raytheon": 1707,
+    "Boeing": 1482,
+    "General Dynamics": 1879,
+    "Lockheed Martin": 1546,
+    "Northrop Grumman": 790,
+    "RTX / Raytheon": 1705,
     "SpaceX": 193
   }
 }
